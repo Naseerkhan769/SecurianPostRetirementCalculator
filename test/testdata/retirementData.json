@@ -1,0 +1,54 @@
+[
+    {
+        "currentAge": "",
+        "retirementAge": "",
+        "currentIncome": "",
+        "spouseIncome": "50000",
+        "currentTotalSavings": "",
+        "currentAnnualSavings": "",
+        "savingsIncreaseRate": "",
+        "socialSecurityBenefits": "Yes",
+        "maritalStatus": "Married",
+        "socialSecurityOverrideAmount": "4000"
+     },
+      {
+        "currentAge": "45",
+        "retirementAge": "65",
+        "currentIncome": "100000",
+        "spouseIncome": "50000",
+        "currentTotalSavings": "300000",
+        "currentAnnualSavings": "5.9",
+        "savingsIncreaseRate": "2",
+        "socialSecurityBenefits": "Yes",
+        "maritalStatus": "Married",
+        "socialSecurityOverrideAmount": "4000"
+     },
+    {
+        "currentAge": "50",
+        "retirementAge": "70",
+        "currentIncome": "130000",
+         "spouseIncome": "70000",
+         "currentTotalSavings": "200000",
+         "currentAnnualSavings": "6.5",
+         "savingsIncreaseRate": "5",
+         "socialSecurityBenefits": "No"
+     },
+     {
+         "currentAge": "38",
+         "retirementAge": "65",
+         "currentIncome": "135000",
+         "spouseIncome": "30000",
+         "currentTotalSavings": "200000",
+         "currentAnnualSavings": "7.5",
+         "savingsIncreaseRate": "3",
+         "socialSecurityBenefits": "Yes",
+         "maritalStatus": "Single",
+         "socialSecurityOverrideAmount": "4000",
+         "adjustDefaultCalculator": "Yes",
+         "additionalIncome": "2000",
+         "retirementDuration": "30",
+         "retirementAnnualIncome": "65",
+         "preRetirementROI": "6",
+         "postRetirementROI": "5"
+     }
+]

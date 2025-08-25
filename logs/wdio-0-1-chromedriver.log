@@ -1,0 +1,4 @@
+Starting ChromeDriver 139.0.7258.128 (e1327e2d24baeb55a21b90cba19a31ca892c50da-refs/branch-heads/7258@{#2581}) on port 60058
+Remote connections are allowed by an allowlist (0.0.0.0).
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 60058.

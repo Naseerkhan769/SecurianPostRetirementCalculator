@@ -1,0 +1,49 @@
+2025-08-25T09:11:44.770Z INFO @wdio/local-runner: Run worker command: run
+2025-08-25T09:11:44.785Z DEBUG @wdio/runner: init remote session
+2025-08-25T09:11:45.307Z DEBUG @wdio/runner: init remote session
+2025-08-25T09:11:45.311Z INFO webdriver: Initiate new session using the WebDriver protocol
+2025-08-25T09:11:45.719Z INFO webdriver: Using Chromedriver v139.0.7258.128 from cache directory C:\Users\salkallu\AppData\Local\Temp
+2025-08-25T09:11:45.997Z INFO @wdio/utils: Started Chromedriver v139.0.7258.128 with params --port=60058 --allowed-origins=* --allowed-ips=0.0.0.0 in 292ms on port 60058
+2025-08-25T09:11:46.000Z INFO webdriver: [POST] http://localhost:60058/session
+2025-08-25T09:11:48.368Z INFO webdriver: Register BiDi handler for session with id 1a651893d2f8329f2388428fd1896825
+2025-08-25T09:11:48.368Z INFO webdriver: Connecting to webSocketUrl ws://127.0.0.1:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:11:48.377Z DEBUG webdriver: Attempt to connect to webSocketUrl ws://127.0.0.1:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:11:48.425Z INFO webdriver: Connected to Bidi protocol at ws://127.0.0.1:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:11:48.425Z INFO webdriver: Connected to WebDriver Bidi interface at ws://127.0.0.1:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:11:48.426Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.contextCreated"]}
+2025-08-25T09:11:48.428Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["log.entryAdded","browsingContext.navigationStarted"]}
+2025-08-25T09:11:48.429Z INFO webdriver: BIDI COMMAND script.addPreloadScript { functionDeclaration: <PreloadScript[1319 bytes]>, contexts: undefined }
+2025-08-25T09:11:48.429Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.navigationStarted","browsingContext.fragmentNavigated","network.responseCompleted","network.beforeRequestSent","network.fetchError"]}
+2025-08-25T09:11:48.429Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.userPromptOpened"]}
+2025-08-25T09:11:48.430Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.navigationStarted"]}
+2025-08-25T09:11:48.431Z INFO webdriver: COMMAND getWindowHandle()
+2025-08-25T09:11:48.432Z INFO webdriver: BIDI COMMAND browsingContext.getTree {}
+2025-08-25T09:11:48.432Z INFO webdriver: [GET] http://localhost:60058/session/1a651893d2f8329f2388428fd1896825/window
+2025-08-25T09:11:48.494Z INFO webdriver: RESULT B3E8509C17B1CA63E00A13B0E215307F
+2025-08-25T09:11:48.500Z INFO webdriverio:PolyfillManager: Adding polyfill script to context with id B3E8509C17B1CA63E00A13B0E215307F
+2025-08-25T09:11:48.500Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[443 bytes] webdriverioPolyfill>","target":{"children":null,"clientWindow":"698228637","context":"B3E8509C17B1CA63E00A13B0E215307F","originalOpener":null,"parent":null,"url":"about:blank","userContext":"default"},"awaitPromise":false}
+2025-08-25T09:11:48.500Z INFO webdriver: BIDI COMMAND script.addPreloadScript { functionDeclaration: <PreloadScript[443 bytes]>, contexts: ["B3E8509C17B1CA63E00A13B0E215307F"] }
+2025-08-25T09:11:48.501Z INFO webdriver: BIDI RESULT {"id":1,"result":{"subscription":"45ac13f9-f276-464d-91d8-97645e00ed4a"},"type":"success"}
+2025-08-25T09:11:48.502Z INFO webdriver: BIDI RESULT {"id":2,"result":{"subscription":"dadbcb24-40dd-472d-9f94-f19a0e9814b8"},"type":"success"}
+2025-08-25T09:11:48.503Z INFO webdriver: BIDI RESULT {"id":4,"result":{"subscription":"e547ccaa-e0bf-4c35-89a6-f9510423d42c"},"type":"success"}
+2025-08-25T09:11:48.504Z INFO webdriver: BIDI RESULT {"id":3,"result":{"script":"299fe778-1e11-4796-82ac-f59c0b6502fc"},"type":"success"}
+2025-08-25T09:11:48.504Z INFO webdriver: BIDI RESULT {"id":5,"result":{"subscription":"24edcda4-dcd1-4563-9849-39e6f0bc9671"},"type":"success"}
+2025-08-25T09:11:48.504Z INFO webdriver: BIDI RESULT {"id":6,"result":{"subscription":"d7b1b9f9-07bb-4445-9c6e-9bae8395e093"},"type":"success"}
+2025-08-25T09:11:48.504Z INFO webdriver: BIDI RESULT {"id":7,"result":{"contexts":[{"children":[],"clientWindow":"698228637","context":"B3E8509C17B1CA63E00A13B0E215307F","originalOpener":null,"parent":null,"url":"about:blank","userContext":"default"}]},"type":"success"}
+2025-08-25T09:11:48.523Z DEBUG @wdio/utils:shim: Finished to run "beforeTest" hook in 1ms
+2025-08-25T09:11:48.524Z INFO webdriver: BIDI COMMAND browsingContext.navigate {"context":"B3E8509C17B1CA63E00A13B0E215307F","url":"http://the-internet.herokuapp.com/dynamic_loading/2","wait":"complete"}
+2025-08-25T09:11:48.546Z INFO webdriver: BIDI RESULT {"id":8,"result":{"realm":"2111606007985044129.-6435942779577710118","result":{"type":"undefined"},"type":"success"},"type":"success"}
+2025-08-25T09:11:48.554Z INFO webdriver: BIDI RESULT {"id":9,"result":{"script":"dd9e261f-5ffe-43d4-bdda-674a74c41878"},"type":"success"}
+2025-08-25T09:12:04.992Z INFO webdriver: BIDI RESULT {"error":"unknown error","id":10,"message":"navigation canceled by context disposal","stacktrace":"Error\n    at new UnknownErrorException (\u003Canonymous>:65:5328)\n    at BrowsingContextImpl.navigate (\u003Canonymous>:680:13729)\n    at async #processCommand (\u003Canonymous>:485:5495)\n    at async CommandProcessor.processCommand (\u003Canonymous>:485:10606)","type":"error"}
+2025-08-25T09:12:05.186Z INFO webdriver: COMMAND navigateTo("http://the-internet.herokuapp.com/dynamic_loading/2")
+2025-08-25T09:12:05.188Z INFO webdriver: [POST] http://localhost:60058/session/1a651893d2f8329f2388428fd1896825/url
+2025-08-25T09:12:05.188Z INFO webdriver: DATA { url: 'http://the-internet.herokuapp.com/dynamic_loading/2' }
+2025-08-25T09:12:05.534Z DEBUG webdriver: request failed due to response error: invalid session id
+2025-08-25T09:12:05.536Z ERROR webdriver: WebDriverError: invalid session id when running "url" with method "POST" and args "{"url":"http://the-internet.herokuapp.com/dynamic_loading/2"}"
+2025-08-25T09:12:05.538Z DEBUG @wdio/utils:shim: Finished to run "afterTest" hook in 0ms
+2025-08-25T09:12:05.554Z DEBUG @wdio/utils:shim: Finished to run "after" hook in 1ms
+2025-08-25T09:12:05.555Z INFO webdriver: COMMAND deleteSession()
+2025-08-25T09:12:05.556Z INFO webdriver: [DELETE] http://localhost:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:12:05.569Z INFO webdriver: RESULT null
+2025-08-25T09:12:05.570Z INFO webdriver: Close Bidi connection to ws://127.0.0.1:60058/session/1a651893d2f8329f2388428fd1896825
+2025-08-25T09:12:05.570Z INFO webdriver: Kill driver process with PID 15788

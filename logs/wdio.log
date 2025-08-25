@@ -1,0 +1,16 @@
+2025-08-25T11:15:43.860Z INFO @wdio/cli:launcher: Run onPrepare hook
+2025-08-25T11:15:43.862Z INFO @wdio/utils: Setting up browser driver for: chrome@stable
+2025-08-25T11:15:43.863Z INFO @wdio/utils: Setting up browser binaries for: chrome@stable
+2025-08-25T11:15:43.866Z INFO webdriver: Using Chromedriver v139.0.7258.128 from cache directory C:\Users\salkallu\AppData\Local\Temp
+2025-08-25T11:15:43.868Z INFO @wdio/cli:launcher: Run onWorkerStart hook
+2025-08-25T11:15:43.868Z INFO @wdio/xvfb: XvfbManager.init() called
+2025-08-25T11:15:43.868Z INFO @wdio/xvfb: Xvfb not needed on current platform
+2025-08-25T11:15:43.869Z INFO @wdio/local-runner: Start worker 0-0 with arg: run wdio.local.conf.js --spec ./test/specs/retirement.spec.js
+2025-08-25T11:15:43.935Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2025-08-25T11:15:43.935Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2025-08-25T11:15:43.935Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+2025-08-25T11:15:43.950Z DEBUG @wdio/local-runner: Send command run to worker with cid "0-0"
+2025-08-25T11:16:53.067Z DEBUG @wdio/local-runner: Runner 0-0 finished with exit code 0
+2025-08-25T11:16:53.069Z INFO @wdio/cli:launcher: Run onWorkerEnd hook
+2025-08-25T11:16:53.095Z INFO @wdio/local-runner: Shutting down spawned worker
+2025-08-25T11:16:53.356Z INFO @wdio/local-runner: Waiting for 0 to shut down gracefully
